@@ -3,6 +3,6 @@ Hii I have started learning Python first time today from Apna College, and I fee
 
 ---
 
-###resources i used
--[youtube] https://youtu.be/ERCMXc8x7mc?si=5Ax159BIxnEFaIv0
+### Resources i used  
+-[youtube] https://youtu.be/ERCMXc8x7mc?si=5Ax159BIxnEFaIv0   
 -[ai]https://www.perplexity.ai/spaces/python-by-apna-college-G7z1R34iRPmqZ.JMN2vdEA
